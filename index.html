@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Francisca Herrera | Portafolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;800&family=Poppins:ital,wght@0,300;0,400;1,400&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ══ HEADER ══ -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#inicio" class="header-logo">FH</a>
+
+      <button class="nav-toggle" aria-label="Abrir menú"
+        onclick="this.classList.toggle('is-open'); this.closest('header').querySelector('.header-nav').classList.toggle('is-open')">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="header-nav">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#cv">CV</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="https://github.com/Franherrerad" target="_blank">GitHub</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="site-wrapper">
+    <div class="frame">
+
+      <!-- ══ PORTADA ══ -->
+      <section class="hero" id="inicio">
+        <div class="shape-left"></div>
+        <div class="hero-content">
+          <p class="year">2025-2026</p>
+          <h1>PORTAFOLIO</h1>
+          <p class="subtitle">Junior software developer</p>
+
+          <div class="hero-image-circle">
+            <img src="assets/portada.png" alt="Foto profesional de Francisca Herrera">
+          </div>
+
+          <div class="hero-description">
+            <p>
+              Soy Francisca Herrera, desarrolladora en formación con conocimientos en
+              JavaScript, Vue.js, .NET y bases de datos. Me interesa crear productos
+              digitales funcionales, claros y bien estructurados, combinando lógica,
+              aprendizaje continuo y enfoque en la experiencia del usuario.
+            </p>
+          </div>
+
+          <p class="author">BY FRANCISCA HERRERA</p>
+        </div>
+        <div class="shape-arch"></div>
+      </section>
+
+      <!-- ══ CV ══ -->
+      <section class="cv-section" id="cv">
+        <div class="cv-shape-left"></div>
+
+        <div class="cv-content">
+
+          <!-- Encabezado CV -->
+          <div class="cv-header">
+            <h2 class="cv-name">FRANCISCA HERRERA</h2>
+            <p class="cv-role">Desarrolladora Full Stack Junior</p>
+            <p class="cv-contact">
+              Chile&nbsp;|&nbsp;Remoto &nbsp;·&nbsp;
+              <a href="mailto:franciscad.herrerad@gmail.com">franciscad.herrerad@gmail.com</a> &nbsp;·&nbsp;
+              <a href="https://github.com/Franherrerad" target="_blank">github.com/franherrerad</a>
+            </p>
+          </div>
+
+          <hr class="cv-divider">
+
+          <!-- Perfil profesional -->
+          <div class="cv-block">
+            <h3 class="cv-block-title">PERFIL PROFESIONAL</h3>
+            <p class="cv-text">
+              Desarrolladora en formación con conocimientos en JavaScript, Vue.js y .NET.
+              Experiencia en desarrollo de aplicaciones web, manejo de bases de datos y
+              automatización de procesos. Me destaco por mi capacidad de aprendizaje,
+              resolución de problemas y adaptación a entornos tecnológicos dinámicos.
+            </p>
+          </div>
+
+          <hr class="cv-divider">
+
+          <!-- Habilidades -->
+          <div class="cv-two-col">
+            <div class="cv-block">
+              <h3 class="cv-block-title">HABILIDADES TÉCNICAS</h3>
+              <ul class="cv-list">
+                <li>JavaScript (ES6+)</li>
+                <li>Vue.js</li>
+                <li>.NET (C#)</li>
+                <li>SQL Server</li>
+                <li>HTML / CSS</li>
+                <li>Git / GitHub</li>
+              </ul>
+            </div>
+
+            <div class="cv-block">
+              <h3 class="cv-block-title">HABILIDADES BLANDAS</h3>
+              <ul class="cv-list">
+                <li>Trabajo en equipo</li>
+                <li>Comunicación efectiva</li>
+                <li>Resolución de problemas</li>
+                <li>Adaptabilidad</li>
+              </ul>
+            </div>
+          </div>
+
+          <hr class="cv-divider">
+
+          <!-- Educación y Certificaciones -->
+          <div class="cv-two-col">
+            <div class="cv-block">
+              <h3 class="cv-block-title">EDUCACIÓN</h3>
+              <p class="cv-institution">IP Santo Tomás</p>
+              <p class="cv-text">2024–2026 · Analista Programador</p>
+            </div>
+
+            <div class="cv-block">
+              <h3 class="cv-block-title">CERTIFICACIONES</h3>
+              <ul class="cv-list">
+                <li>Bootcamp Desarrollo Web — Alkemy</li>
+                <li>Bootcamp Data Science</li>
+                <li>Alura Latam</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="shape-arch cv-arch"></div>
+      </section>
+
+      <!-- ══ PROYECTOS ══ -->
+      <section class="projects-section" id="proyectos">
+        <div class="projects-shape-left"></div>
+
+        <div class="projects-content">
+          <h2 class="section-title">
+            <span>PROYECTOS</span>
+            <span>DESTACADOS</span>
+          </h2>
+
+          <div class="projects-grid">
+
+            <!-- BookList SPA -->
+            <article class="project-card">
+              <a href="https://github.com/Franherrerad/booklist-spa" target="_blank" class="project-circle">
+                <img src="assets/booklist-spa.png" alt="Proyecto BookList SPA">
+              </a>
+              <div class="project-text">
+                <div class="project-tags">
+                  <span>Vue.js</span><span>SPA</span><span>Router</span>
+                </div>
+                <h3>BookList SPA</h3>
+                <p>
+                  Aplicación de página única desarrollada con Vue.js. Incluye navegación
+                  por rutas, componentes reutilizables y renderizado dinámico de catálogo
+                  de libros.
+                </p>
+                <a class="project-link" href="https://github.com/Franherrerad/booklist-spa" target="_blank">
+                  Ver en GitHub →
+                </a>
+              </div>
+            </article>
+
+            <!-- Alke Wallet -->
+            <article class="project-card project-card-reverse">
+              <a href="https://github.com/Franherrerad/AlkeWallet" target="_blank" class="project-circle">
+                <img src="assets/alkewallet.png" alt="Proyecto Alke Wallet">
+              </a>
+              <div class="project-text">
+                <div class="project-tags">
+                  <span>JavaScript</span><span>Bootstrap</span><span>Login</span>
+                </div>
+                <h3>Alke Wallet</h3>
+                <p>
+                  Simulación de billetera digital con autenticación, validaciones de
+                  formularios, historial de transacciones e interfaz construida con
+                  JavaScript y Bootstrap.
+                </p>
+                <a class="project-link" href="https://github.com/Franherrerad/AlkeWallet" target="_blank">
+                  Ver en GitHub →
+                </a>
+              </div>
+            </article>
+
+            <!-- Amigo Secreto -->
+            <article class="project-card">
+              <a href="https://github.com/Franherrerad/amigosecreto" target="_blank" class="project-circle">
+                <img src="assets/amigosecreto.png" alt="Amigo Secreto">
+              </a>
+              <div class="project-text">
+                <div class="project-tags">
+                  <span>JavaScript</span><span>DOM</span><span>Interactivo</span>
+                </div>
+                <h3>Amigo Secreto</h3>
+                <p>
+                  Aplicación interactiva que gestiona una lista de participantes y
+                  realiza un sorteo aleatorio justo para asignar pares de amigo secreto.
+                </p>
+                <a class="project-link" href="https://github.com/Franherrerad/amigosecreto" target="_blank">
+                  Ver en GitHub →
+                </a>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <div class="shape-arch projects-arch"></div>
+      </section>
+
+    </div><!-- /frame -->
+  </main>
+
+  <!-- ══ FOOTER ══ -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p class="footer-name">Francisca Herrera</p>
+        <p class="footer-tagline">Junior software developer</p>
+      </div>
+
+      <nav class="footer-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#cv">CV</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="https://github.com/Franherrerad" target="_blank">GitHub</a>
+      </nav>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2025-2026 Francisca Herrera. Todos los derechos reservados.</p>
+        <div class="footer-arch"></div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
